@@ -1,0 +1,382 @@
+{
+  "id": "sun-patrykpatrzy",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@patrykpatrzy Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_eca95eb02762",
+    "display_name": "patrykpatrzy",
+    "user_id": "@patrykpatrzy",
+    "description": "Community Archive-derived proof-of-search sun for @patrykpatrzy.",
+    "document_count": 58419,
+    "word_count": 386774,
+    "active_days": 2002,
+    "emissions": [
+      "Nie",
+      "Ale",
+      "Vulpinegarm",
+      "Tak",
+      "Jak",
+      "Jest"
+    ],
+    "generated_at": "2026-06-28T22:08:18.169141+00:00",
+    "color": "#f59e0b",
+    "mass": 12.866
+  },
+  "planets": [
+    {
+      "id": "planet_54cfbcc459f1",
+      "name": "Nie",
+      "summary": "Archive cluster around nie: 54054 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "nie",
+        "corvussapien",
+        "nyrdits",
+        "don",
+        "sporo_bobu"
+      ],
+      "artifacts": [
+        {
+          "id": "art_bc1cb756b2f9",
+          "title": "Nie receipt from 2025-11-16",
+          "excerpt": "https://t.co/Z7iCrbq55k https://t.co/nwnoQOVCN9",
+          "source_document_id": "1989974164955173265",
+          "timestamp": "2025-11-16T08:29:47+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1989974164955173265",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: nie, corvussapien, nyrdits, don."
+        },
+        {
+          "id": "art_ff8c259440e8",
+          "title": "Nie receipt from 2025-02-11",
+          "excerpt": "Ironic https://t.co/YxCXIQfxxN",
+          "source_document_id": "1889325740467912729",
+          "timestamp": "2025-02-11T14:48:53+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1889325740467912729",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: nie, corvussapien, nyrdits, don."
+        },
+        {
+          "id": "art_fce5a86afcf7",
+          "title": "Nie receipt from 2025-05-10",
+          "excerpt": "https://t.co/2HpzvcjpA0 https://t.co/CHU4lhnpMp",
+          "source_document_id": "1921149598527103464",
+          "timestamp": "2025-05-10T10:25:32+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1921149598527103464",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: nie, corvussapien, nyrdits, don."
+        },
+        {
+          "id": "art_8da56d4bfb7d",
+          "title": "Nie receipt from 2023-09-14",
+          "excerpt": "@tulpapilled I haven't been hugged in almost 4 years",
+          "source_document_id": "1702220760754929998",
+          "timestamp": "2023-09-14T07:20:29+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1702220760754929998",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: nie, corvussapien, nyrdits, don."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_fe2429677883",
+      "proof_score": 1,
+      "mass": 38.301,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_0950c7388200",
+      "name": "Ale",
+      "summary": "Archive cluster around ale: 937 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "ale",
+        "tak",
+        "jest",
+        "jak",
+        "mnie"
+      ],
+      "artifacts": [
+        {
+          "id": "art_bb8d68c0267a",
+          "title": "Ale receipt from 2026-02-06",
+          "excerpt": "@Fastinfoo Obecnie chyba najlepszy w postkomunistycznej historii? Ma swoje minusy, ale prawdopodobnie trzaskowski byłby gorszy",
+          "source_document_id": "2019718237920133536",
+          "timestamp": "2026-02-06T10:22:07+00:00",
+          "url": "https://x.com/patrykpatrzy/status/2019718237920133536",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ale, tak, jest, jak."
+        },
+        {
+          "id": "art_1cee39609a9a",
+          "title": "Ale receipt from 2025-07-02",
+          "excerpt": "@koneser_misia wow ale dziwna ta cola haha https://t.co/mWRPdKUOZH",
+          "source_document_id": "1940448942497689774",
+          "timestamp": "2025-07-02T16:34:14+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1940448942497689774",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ale, tak, jest, jak."
+        },
+        {
+          "id": "art_8f3fe8eef264",
+          "title": "Ale receipt from 2025-01-18",
+          "excerpt": "@Jacek85281417 @parasolaola dla mnie wygląda na samotnego człowieka, ale cóż...",
+          "source_document_id": "1880672723392934246",
+          "timestamp": "2025-01-18T17:44:53+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1880672723392934246",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ale, tak, jest, jak."
+        },
+        {
+          "id": "art_4458e5e444f4",
+          "title": "Ale receipt from 2024-10-09",
+          "excerpt": "@lodybubblegum Ale obrzydliwe usta",
+          "source_document_id": "1843928700519428604",
+          "timestamp": "2024-10-09T08:17:15+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1843928700519428604",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: ale, tak, jest, jak."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a1b18d9e7b56",
+      "proof_score": 1,
+      "mass": 26.952,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_415b6f0c3dfd",
+      "name": "Vulpinegarm",
+      "summary": "Archive cluster around vulpinegarm: 1308 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "vulpinegarm",
+        "corvussapien",
+        "don",
+        "yeah",
+        "too"
+      ],
+      "artifacts": [
+        {
+          "id": "art_b9b32ab8d40d",
+          "title": "Vulpinegarm receipt from 2025-07-13",
+          "excerpt": "@CorvusSapien @VulpineGarm well horsegirls don't exist but dogs do and y'know... and that's fucked up",
+          "source_document_id": "1944292542582821164",
+          "timestamp": "2025-07-13T07:07:20+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1944292542582821164",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vulpinegarm, corvussapien, don, yeah."
+        },
+        {
+          "id": "art_f08535b061b6",
+          "title": "Vulpinegarm receipt from 2025-08-18",
+          "excerpt": "@BROMBERGFUHRERR The Nordic race @VulpineGarm @CorvusSapien",
+          "source_document_id": "1957360053775896921",
+          "timestamp": "2025-08-18T08:32:57+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1957360053775896921",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vulpinegarm, corvussapien, don, yeah."
+        },
+        {
+          "id": "art_4662cc8602fd",
+          "title": "Vulpinegarm receipt from 2025-11-10",
+          "excerpt": "@VulpineGarm Yes, love is about compromise and sacrifice, if you just avoid the issues they will compound overtime resulting in a nasty breakup",
+          "source_document_id": "1987806848611672136",
+          "timestamp": "2025-11-10T08:57:39+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1987806848611672136",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vulpinegarm, corvussapien, don, yeah."
+        },
+        {
+          "id": "art_b23c33e89a49",
+          "title": "Vulpinegarm receipt from 2025-08-30",
+          "excerpt": "@VulpineGarm they might not have anyone to talk with at home or wherever (they should've had more kids)",
+          "source_document_id": "1961739723300327788",
+          "timestamp": "2025-08-30T10:36:12+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1961739723300327788",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: vulpinegarm, corvussapien, don, yeah."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_f1395e0d417d",
+      "proof_score": 1,
+      "mass": 27.953,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_dc8f668a0dc9",
+      "name": "Tak",
+      "summary": "Archive cluster around tak: 782 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "tak",
+        "jak",
+        "samo",
+        "jest",
+        "czemu"
+      ],
+      "artifacts": [
+        {
+          "id": "art_ca2d9b670bc0",
+          "title": "Tak receipt from 2025-10-25",
+          "excerpt": "@gunthera_mws Meh, oni i tak całe swoje miasta rozpierdolili po zapriorytetowaniu samochodu",
+          "source_document_id": "1982061207722029143",
+          "timestamp": "2025-10-25T12:26:31+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1982061207722029143",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: tak, jak, samo, jest."
+        },
+        {
+          "id": "art_12335386a4d0",
+          "title": "Tak receipt from 2024-11-30",
+          "excerpt": "@PatkaaaP rude, a tak serio to bez znaczenia.",
+          "source_document_id": "1862933561050808435",
+          "timestamp": "2024-11-30T18:55:47+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1862933561050808435",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: tak, jak, samo, jest."
+        },
+        {
+          "id": "art_c24345af5e71",
+          "title": "Tak receipt from 2026-02-02",
+          "excerpt": "@MothMusume Tak samo prawdopodobne jak ci co są za aborcją tylko dla składania dzieci w ofierze molochowi albo baalowi .-.",
+          "source_document_id": "2018255932908593487",
+          "timestamp": "2026-02-02T09:31:26+00:00",
+          "url": "https://x.com/patrykpatrzy/status/2018255932908593487",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: tak, jak, samo, jest."
+        },
+        {
+          "id": "art_7dc4fb99ff80",
+          "title": "Tak receipt from 2025-10-12",
+          "excerpt": "@RadFemPilsudski no cóż, sami to sobie sprowadzili, a my niedługo powtórzymy ich błąd. Tak samo jak niemcy i \"córka\" z mali i \"syn\" z haiti https://t.co/KOFH6nasT8",
+          "source_document_id": "1977360212483862856",
+          "timestamp": "2025-10-12T13:06:26+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1977360212483862856",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: tak, jak, samo, jest."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2a05538e9970",
+      "proof_score": 1,
+      "mass": 26.099,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_18d1ef8d9fb0",
+      "name": "Jak",
+      "summary": "Archive cluster around jak: 769 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "jak",
+        "jest",
+        "wygl",
+        "tam",
+        "nyrdits"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9104d0682adb",
+          "title": "Jak receipt from 2025-07-27",
+          "excerpt": "@MothMusume Podobnie jak gwałt czy kanibalizm 🙃",
+          "source_document_id": "1949473319314395187",
+          "timestamp": "2025-07-27T14:13:53+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1949473319314395187",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jak, jest, wygl, tam."
+        },
+        {
+          "id": "art_573c6b561d3c",
+          "title": "Jak receipt from 2026-03-28",
+          "excerpt": "@Dkto412695 Literalnie jak w zegarku https://t.co/T95s5jcaY4",
+          "source_document_id": "2038009360803090853",
+          "timestamp": "2026-03-28T21:44:30+00:00",
+          "url": "https://x.com/patrykpatrzy/status/2038009360803090853",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jak, jest, wygl, tam."
+        },
+        {
+          "id": "art_db35cea7e0e2",
+          "title": "Jak receipt from 2025-07-10",
+          "excerpt": "@ChlebekFinski A jak sprawdzisz kogo obserwuje to połowa kont o tematyce erotycznej",
+          "source_document_id": "1943261474522124588",
+          "timestamp": "2025-07-10T10:50:14+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1943261474522124588",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jak, jest, wygl, tam."
+        },
+        {
+          "id": "art_2ea090561d29",
+          "title": "Jak receipt from 2025-06-02",
+          "excerpt": "@starsforyoongs Brzmi jak skill issue",
+          "source_document_id": "1929478832202846710",
+          "timestamp": "2025-06-02T10:02:56+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1929478832202846710",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jak, jest, wygl, tam."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b09f0ea39e34",
+      "proof_score": 1,
+      "mass": 26.182,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_60edb1cb7204",
+      "name": "Jest",
+      "summary": "Archive cluster around jest: 569 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "jest",
+        "kurwa",
+        "dla",
+        "czy",
+        "tam"
+      ],
+      "artifacts": [
+        {
+          "id": "art_ed7f94235c3c",
+          "title": "Jest receipt from 2024-07-11",
+          "excerpt": "@YDakima65862 ...czy to jest ela gawin",
+          "source_document_id": "1811435406275051797",
+          "timestamp": "2024-07-11T16:20:30+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1811435406275051797",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jest, kurwa, dla, czy."
+        },
+        {
+          "id": "art_fb2932521432",
+          "title": "Jest receipt from 2026-03-19",
+          "excerpt": "@PolishExpPatch Czy pokazanie narodowości jest możliwe?",
+          "source_document_id": "2034603763126636741",
+          "timestamp": "2026-03-19T12:11:52+00:00",
+          "url": "https://x.com/patrykpatrzy/status/2034603763126636741",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jest, kurwa, dla, czy."
+        },
+        {
+          "id": "art_4f313abe88be",
+          "title": "Jest receipt from 2024-11-14",
+          "excerpt": "@_vadixa Nosz kurna w jaki sposób to jest hit tweet XD",
+          "source_document_id": "1856984379710493027",
+          "timestamp": "2024-11-14T08:55:51+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1856984379710493027",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jest, kurwa, dla, czy."
+        },
+        {
+          "id": "art_68d04cfcc58c",
+          "title": "Jest receipt from 2025-06-19",
+          "excerpt": "@bientyqueen Przecież to cud nauki a wy się spłakaliście. Tylko problem że jest czarna",
+          "source_document_id": "1935708943612817463",
+          "timestamp": "2025-06-19T14:39:10+00:00",
+          "url": "https://x.com/patrykpatrzy/status/1935708943612817463",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: jest, kurwa, dla, czy."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_5966c2015c1c",
+      "proof_score": 0.985,
+      "mass": 25.543,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
